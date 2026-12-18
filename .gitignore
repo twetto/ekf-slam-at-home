@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+venv/
+.venv/
+
+# EuRoC sequences (download separately, see README)
+MH_0*/
+V1_0*/
+V2_0*/
+*.zip
+
+# The notes live in the website repository
+blog/
